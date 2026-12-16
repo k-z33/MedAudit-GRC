@@ -1,0 +1,3 @@
+[{"name":"CloudDent EHR","service":"EHR hosting","phi":true,"baa":true,"soc2":true,"breach_hours":24},
+ {"name":"QuickSmile AI","service":"Radiograph AI triage","phi":true,"baa":false,"soc2":false,"breach_hours":72},
+ {"name":"MedBilling Pro","service":"Claims clearinghouse","phi":true,"baa":true,"soc2":true,"breach_hours":48}]

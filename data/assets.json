@@ -1,0 +1,8 @@
+{"organization": "Meridian Clinical and Dental Network (fictional)", "assessment_date": "2026-12-16",
+ "assets": [
+ {"name":"Cloud EHR database","criticality":"Critical","mfa":true,"logging":true,"tls":"1.3","encrypted":true,"backup_days":14,"edr":true},
+ {"name":"Imaging PACS server","criticality":"Critical","mfa":false,"logging":true,"tls":"1.1","encrypted":false,"backup_days":120,"edr":true},
+ {"name":"Patient intake portal","criticality":"High","mfa":true,"logging":false,"tls":"1.2","encrypted":true,"backup_days":25,"edr":true},
+ {"name":"Intraoral scanner workstations","criticality":"High","mfa":false,"logging":false,"tls":"1.2","encrypted":true,"backup_days":45,"edr":false},
+ {"name":"e-Prescription gateway","criticality":"Critical","mfa":true,"logging":true,"tls":"1.3","encrypted":true,"backup_days":7,"edr":true}
+]}

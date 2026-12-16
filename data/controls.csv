@@ -1,0 +1,11 @@
+id,title,hipaa,nist,iso,check,status,likelihood,impact,owner,remediation
+C01,Multi-factor authentication,164.312(d),PR.AA-03,A.8.5,mfa,,4,5,IAM lead,Enforce MFA on all ePHI systems
+C02,Audit logging,164.312(b),PR.PS-04,A.8.15,logging,,4,5,SecOps lead,Forward logs to a central SIEM
+C03,Encryption in transit (TLS 1.2+),164.312(e)(1),PR.DS-02,A.8.24,tls,,4,4,Network lead,Disable TLS 1.0 and 1.1
+C04,Encryption at rest,164.312(a)(2)(iv),PR.DS-01,A.8.24,encrypted,,5,5,Infrastructure lead,Encrypt imaging storage with AES-256
+C05,Backup restore tested within 90 days,164.308(a)(7)(ii)(D),PR.DS-11,A.8.13,backup,,4,5,Infrastructure lead,Run and document a restore test
+C06,Endpoint malware protection (EDR),164.308(a)(5)(ii)(B),DE.CM-09,A.8.7,edr,,4,5,Clinical IT lead,Deploy a vendor-approved EDR agent
+C07,Security risk analysis,164.308(a)(1)(ii)(A),ID.RA-05,A.5.7,admin,Implemented,4,4,Security officer,Repeat the risk analysis yearly
+C08,Security awareness training,164.308(a)(5)(i),PR.AT-01,A.6.3,admin,Partial,4,3,HR and compliance,Complete training for remaining staff
+C09,Incident response exercise,164.308(a)(6)(ii),ID.IM-02,A.5.24,admin,Missing,5,5,SecOps lead,Write the IR plan and run a tabletop exercise
+C10,Workstation auto-logoff,164.312(a)(2)(iii),PR.AA-05,A.8.1,admin,Implemented,3,4,Clinic operations,Verify timeout settings quarterly
